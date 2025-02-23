@@ -1,4 +1,4 @@
-[Mockup Tampilan WorshipFinder](https://www.figma.com/proto/BbOznovk648RcbeT9Gd2v5/KELOMPOK-4-SE-(2)?node-id=25-46&p=f&t=uQuQob3hV1lgwIZC-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A46)
+[Mockup Tampilan WorshipFinder](https://www.figma.com/design/BbOznovk648RcbeT9Gd2v5/KELOMPOK-4-SE-(2)?node-id=0-1&t=zhzkYJKssJR8mLLe-1)
 
 
 Sedikit Penjelasan mengenai mockup website yang kami buat:
