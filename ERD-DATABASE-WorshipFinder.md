@@ -1,4 +1,4 @@
-[ERD Database WorshipFinder](https://drive.google.com/file/d/13DnShzC0F_6JGPyH5kvC5OTb8GftzAjZ/view?usp=sharing)
+[ERD Database WorshipFinder](https://app.diagrams.net/#G13DnShzC0F_6JGPyH5kvC5OTb8GftzAjZ#%7B%22pageId%22%3A%22DeXZuMEGWbDlarv7Grsp%22%7D)
 
 
 
