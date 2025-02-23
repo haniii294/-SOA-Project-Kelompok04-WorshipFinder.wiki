@@ -1,1 +1,1 @@
-Welcome to the KELOMPOK-4-SE-2- wiki!
+Welcome to the [SOA] Tugas 02 - Kelompok 04 : WorshipFinder wiki!
